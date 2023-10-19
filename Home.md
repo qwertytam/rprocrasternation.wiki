@@ -5,3 +5,4 @@ Welcome to the rprocrasternation wiki!
 - https://www.youtube.com/watch?v=nDa6aHxiSYQ
 - https://www.youtube.com/watch?v=Ya38ZYH68is&t=1s
 - https://www.youtube.com/watch?v=3exV7ZjarxA
+- https://geocompx.org/post/2023/rgdal-retirement/
