@@ -21,4 +21,5 @@ Welcome to the rprocrasternation wiki!
 - https://github.com/tashapiro/TidyTuesday/blob/master/2023/W6/tt-big-tech.R
 - https://github.com/gkaramanis/tidytuesday/tree/master/2023/2023-week_06
 
-
+*** Packages ***
+- ```janitor``` for data cleaning e.g., creating clean names, remove empty/constants cells from excel files, converting excel dates, finding duplicates https://twitter.com/rappa753/status/1663908243666530304
