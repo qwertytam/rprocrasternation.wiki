@@ -6,6 +6,7 @@ Welcome to the rprocrasternation wiki!
 - https://www.youtube.com/watch?v=Ya38ZYH68is&t=1s
 - https://www.youtube.com/watch?v=3exV7ZjarxA
 - https://geocompx.org/post/2023/rgdal-retirement/
+- https://www.youtube.com/watch?v=E0I-G6rWESQ&t=2s > for using & parsing variable and column names in functions
 
 
 ## Mapping
@@ -24,5 +25,33 @@ Welcome to the rprocrasternation wiki!
 
 - https://paleolimbot.github.io/ggspatial/ good for adding basemaps to rstats ```ggspatial::annotation_map_tile()```
 
-*** Packages ***
+
+```
+An interactive map in a single tweet:
+
+tidycensus::get_acs(
+  geography = "tract",
+  variables = "B19013_001",
+  state = "IL",
+  geometry = TRUE
+) |>
+  mapview::mapview(
+    zcol = "estimate",
+    [http://layer.name](https://t.co/tTyKyICGu9) = "Median household income"
+  )
+```
+
+- https://statisticsglobe.com/table-r
+- https://www.business-science.io/code-tools/2023/07/06/kmeans-clustering.html?el=twitter
+- https://www.business-science.io/code-tools/2023/04/30/chatgpt-prompt-osmdata.html
+- https://github.com/faridrashidi/kaggle-solutions
+
+
+
+## Packages
 - ```janitor``` for data cleaning e.g., creating clean names, remove empty/constants cells from excel files, converting excel dates, finding duplicates https://twitter.com/rappa753/status/1663908243666530304
+- https://business-science.github.io/tidyquant/ for financial analysis
+- clustering: Tidyclust
+- officedown: Make Microsoft word reports from R
+- https://hypebright.nl/index.php/en/2023/07/25/building-serverless-shiny-apps-with-webr-a-step-by-step-guide/
+
