@@ -1,10 +1,10 @@
 Welcome to the rprocrasternation wiki!
-- https://3mw.albert-rapp.de/p/epoxy-intro
-- https://github.com/koenderks/aRtsy
-- https://twitter.com/rappa753/status/1710294007606128923
-- https://www.youtube.com/watch?v=nDa6aHxiSYQ
-- https://www.youtube.com/watch?v=Ya38ZYH68is&t=1s
-- https://www.youtube.com/watch?v=3exV7ZjarxA
+- https://3mw.albert-rapp.de/p/epoxy-intro > souped up 'glue' package for formatting text
+- https://github.com/koenderks/aRtsy > generative art
+- https://twitter.com/rappa753/status/1710294007606128923 > Pro tip: Instead of writing long texts into the labs() function of your ggplot, try assembling the text with snippets using the glue function. LEFT: Everything in labs() RIGHT: split into multiple lines and saved into a variable
+- https://www.youtube.com/watch?v=nDa6aHxiSYQ > Stop making messy line charts and create meaningful plots instead
+- https://www.youtube.com/watch?v=Ya38ZYH68is&t=1s > Empowering change with creative 3D data visuals and maps I 2023
+- https://www.youtube.com/watch?v=3exV7ZjarxA > Fix stacked bar charts in seconds
 - https://geocompx.org/post/2023/rgdal-retirement/
 - https://www.youtube.com/watch?v=E0I-G6rWESQ&t=2s > for using & parsing variable and column names in functions
 
