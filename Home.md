@@ -49,7 +49,7 @@ tidycensus::get_acs(
 
 
 ## Packages
-- ```janitor``` for data cleaning e.g., creating clean names, remove empty/constants cells from excel files, converting excel dates, finding duplicates https://twitter.com/rappa753/status/1663908243666530304
+- ```janitor``` for data cleaning e.g., creating clean names, remove empty/constants cells from excel files, converting excel dates, finding duplicates https://twitter.com/rappa753/status/1663908243666530304   https://sfirke.github.io/janitor/
 - https://business-science.github.io/tidyquant/ for financial analysis
 - clustering: Tidyclust
 - officedown: Make Microsoft word reports from R
